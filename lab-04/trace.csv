@@ -1,0 +1,13 @@
+requirement,test,expected,actual
+R1,T01,invalid-invite,invalid-invite
+R1,T02,invalid-time,invalid-time
+R1,T03,invalid-participants,invalid-participants
+R2,T04,accepted,accepted
+R2,T05,room-full,room-full
+R2,T06,accepted,accepted
+R3,T07,duplicate-retry,duplicate-retry
+R3,T08,id-conflict,id-conflict
+R3,T09,2,2
+R4,T10,room-full,room-full
+R4,T11,accepted,accepted
+R5,T12,True,True

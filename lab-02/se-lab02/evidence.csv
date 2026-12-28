@@ -1,0 +1,14 @@
+evidence,present,example
+README,1,README.md
+LICENSE,1,LICENSE.md
+CHANGES,1,CHANGELOG.md
+CONTRIBUTING,1,.github/CONTRIBUTING.md
+CODE_OF_CONDUCT,1,docs/code_of_conduct.md
+SECURITY,0,
+CI,1,.github/workflows/publish.yml
+tests,1,tests/__init__.py
+docs,1,docs/CNAME
+pre-commit,0,
+issue templates,1,.github/ISSUE_TEMPLATE/1-issue.md
+dependabot,1,.github/dependabot.yml
+packaging,1,pyproject.toml
